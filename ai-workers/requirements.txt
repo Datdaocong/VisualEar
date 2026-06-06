@@ -1,0 +1,16 @@
+# VisualEar AI Worker - Requirements
+# Python 3.10.x required
+
+# === AI core libraries ===
+tensorflow-cpu>=2.15.0
+tensorflow-hub>=0.16.1
+
+# === Data processing ===
+numpy>=1.23.5
+scipy>=1.11.0
+librosa>=0.10.1
+
+# === Communication & Utilities ===
+paho-mqtt>=2.0.0
+python-dotenv>=1.0.1
+loguru>=0.7.2
